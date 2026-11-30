@@ -1,0 +1,2 @@
+method,users,k,precision,recall,hit_rate,ndcg
+CBF,200,10,0.0485,0.0027980929896012164,0.325,0.04646278887190632

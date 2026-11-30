@@ -1,0 +1,117 @@
+{
+  "download_completed_utc": "2026-11-11T04:42:18.920045+00:00",
+  "record_id": 18164998,
+  "doi": "10.5281/zenodo.18164998",
+  "upstream_commit": "a22f13b07d8b9d6b15e0cec2e97393f2bb0c40b3",
+  "files": [
+    {
+      "path": "data/raw/KuaiRec.zip",
+      "url": "https://zenodo.org/api/records/18164998/files/KuaiRec.zip/content",
+      "bytes": 431964858,
+      "publisher_checksum": "md5:261550d472c48eff4990fb13c0e5bcf7",
+      "verified": true,
+      "sha256": "c23f211cf109c7a060a25a4afe9e8c681b1ccbbc816cca921d87ad37dd11c70c"
+    }
+  ],
+  "extracted": [
+    {
+      "path": "data/extracted/KuaiRec 2.0/LICENSE",
+      "bytes": 20138,
+      "sha256": "187442db4df3afd21f2f0525739fd4beac28a62daaba3ee8d3533f60e7c33ec7"
+    },
+    {
+      "path": "data/extracted/KuaiRec 2.0/Statistics_KuaiRec.ipynb",
+      "bytes": 314195,
+      "sha256": "f0c91aa0dc6e412e171cb6dffc6f1d82e9b11780dcd72a08e8f8bb1a5c581895"
+    },
+    {
+      "path": "data/extracted/KuaiRec 2.0/data/big_matrix.csv",
+      "bytes": 1083521226,
+      "sha256": "4ee1a72ff9ce4e86ef50525da9dfd7aefcefa717b37c9d570010f689c42f4ef9"
+    },
+    {
+      "path": "data/extracted/KuaiRec 2.0/data/item_categories.csv",
+      "bytes": 113130,
+      "sha256": "b8b8330387cd69659ff6b35b9b69bb35303196a5264d5d7743e92ae8e19cd15e"
+    },
+    {
+      "path": "data/extracted/KuaiRec 2.0/data/item_daily_features.csv",
+      "bytes": 85855213,
+      "sha256": "45943d63c44652b6403f3a4f78c7225e1afe7916bab17d9a674d7979245e085b"
+    },
+    {
+      "path": "data/extracted/KuaiRec 2.0/data/kuairec_caption_category.csv",
+      "bytes": 1964578,
+      "sha256": "08f6ec40059c5a7ecdcebf615d080d9cf8f59f9497f6d66e8d5ccabdc7cab2d9"
+    },
+    {
+      "path": "data/extracted/KuaiRec 2.0/data/small_matrix.csv",
+      "bytes": 406155844,
+      "sha256": "6b601cd38b2600d8734b4aede309ad73d1e201fdc4bd76d4bc7d2534793d7d15"
+    },
+    {
+      "path": "data/extracted/KuaiRec 2.0/data/social_network.csv",
+      "bytes": 6910,
+      "sha256": "92a65bc4190778f737619167bf46d920d935e4666b93101c963647c35a80c6a6"
+    },
+    {
+      "path": "data/extracted/KuaiRec 2.0/data/user_features.csv",
+      "bytes": 744174,
+      "sha256": "c03ce5c6e90c50407b45585bde983db3079492346f7fa676d860777abfd783f4"
+    },
+    {
+      "path": "data/extracted/KuaiRec 2.0/figs/KuaiRec.png",
+      "bytes": 300178,
+      "sha256": "3aa41a96c1f4f5eb5282cda992718ca94d1f48c311a9ddf83a24c4f9420eed62"
+    },
+    {
+      "path": "data/extracted/KuaiRec 2.0/figs/colab-badge.svg",
+      "bytes": 2369,
+      "sha256": "a590b05e22690c59d120ad562fa6bd74f9e2e8e5f5a8c88381e1bebc99ad0f22"
+    },
+    {
+      "path": "data/extracted/KuaiRec 2.0/loaddata.py",
+      "bytes": 1188,
+      "sha256": "c9c01274367cd718a5b458082d58d68c74e3b7a7bf6b4db9e4a58e3876308dc7"
+    }
+  ],
+  "sources": [
+    {
+      "path": "sources/LICENSE",
+      "bytes": 20138,
+      "sha256": "187442db4df3afd21f2f0525739fd4beac28a62daaba3ee8d3533f60e7c33ec7"
+    },
+    {
+      "path": "sources/README.md",
+      "bytes": 35503,
+      "sha256": "163f14d59a92a85ed5e57a0c74427d784526aa196e9bea662b002bf431b720ba"
+    },
+    {
+      "path": "sources/loaddata.py",
+      "bytes": 1188,
+      "sha256": "c9c01274367cd718a5b458082d58d68c74e3b7a7bf6b4db9e4a58e3876308dc7"
+    },
+    {
+      "path": "sources/paper_2202.10842v3.html",
+      "bytes": 217534,
+      "sha256": "e97cfa33dd707ec13dda99cadae387ee6f3debea791a18177a9a0e3ac7d0e9ae"
+    },
+    {
+      "path": "sources/upstream_commit.json",
+      "bytes": 14392,
+      "sha256": "ff5ba0d230dab889799ec869112bdcacb0433448f34dfb4ec09321dcc0aa0b38"
+    },
+    {
+      "path": "sources/zenodo_record.json",
+      "bytes": 5201,
+      "sha256": "7ae6326fc0d19bee35b2881b1b9240674515ad4f5dfa546ce4fa3dc0a6675cdf"
+    }
+  ],
+  "crc_passed": true,
+  "not_downloaded": [
+    "user_features_raw.csv",
+    "video_raw_categories_multi.csv",
+    "standalone duplicate caption CSV"
+  ],
+  "note": "Raw archive preserved. No upstream code executed. No API credentials or paid services used."
+}

@@ -1,0 +1,3 @@
+﻿file,total_rows,unique_pairs,repeated_pairs,extra_rows
+big_matrix.csv,12530806,10300969,1841544,2229837
+small_matrix.csv,4676570,4676570,0,0

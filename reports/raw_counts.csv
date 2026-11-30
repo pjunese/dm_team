@@ -1,0 +1,4 @@
+﻿file,rows,unique_users,unique_videos
+big_matrix.csv,12530806,7176,10728
+small_matrix.csv,4676570,1411,3327
+item_categories.csv,10728,,10728

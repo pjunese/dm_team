@@ -1,0 +1,17 @@
+.venv/
+work/
+runs/
+data/
+__pycache__/
+.DS_Store
+*.pdf
+*.html
+*.htm
+*.docx
+~$*
+*.zip
+*.sqlite
+*.npz
+*.pkl
+.env
+/AI_USE.md

@@ -1,0 +1,3 @@
+﻿file,rule,before,excluded,after
+big_matrix.csv,exact_duplicate,12530806,965819,11564987
+small_matrix.csv,keep_missing_time,4676570,0,4676570
